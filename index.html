@@ -3,24 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="RBlazeTech is Randy Blaze's personal studio for learning, building, and sharing web projects.">
+    <meta name="description" content="Randy Blaze’s portfolio of web projects, community experiences, and creative work.">
     <meta name="theme-color" content="#090c10">
     <title>RBlazeTech — Randy Blaze</title>
-     <meta name="description" content="Randy Blaze is a frontend developer building clean, responsive and user-friendly web experiences. Portfolio, projects, journey and more.">
   <meta name="author" content="Randy Blaze">
+  <meta name="google-site-verification" content="79akMtoeurWqTLJu-1355qBxIJe6fupxUwqqjpjYnv4" />
+  <meta name="google-site-verification" content="hu2gXxiDGKF8uGCfcbgW7aVWJHP4_q7dKrjJmdz9W_w" />
   <link rel="canonical" href="https://randyblazedev.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://randyblazedev.github.io/">
-  <meta name="google-site-verification" content="79akMtoeurWqTLJu-1355qBxIJe6fupxUwqqjpjYnv4" />
   <meta property="og:title" content="Randy Blaze — Frontend Developer">
   <meta property="og:description" content="I build modern websites that feel as good as they look.">
-  <meta property="og:image" content="https://randyblazedev.github.io/blaze.jpg">
+  <meta property="og:image" content="https://randyblazedev.github.io/blaze.jpg.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="google-site-verification" content="hu2gXxiDGKF8uGCfcbgW7aVWJHP4_q7dKrjJmdz9W_w" />
-  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <meta name="twitter:title" content="Randy Blaze — Frontend Developer">
   <meta name="twitter:description" content="I build modern websites that feel as good as they look.">
-    <meta name="twitter:image" content="https://randyblazedev.github.io/blaze.jpg">
+    <meta name="twitter:image" content="https://randyblazedev.github.io/blaze.jpg.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -46,6 +45,14 @@
             html {
                 scroll-behavior: auto;
             }
+        }
+    
+        a:focus-visible, button:focus-visible, summary:focus-visible {
+            outline: 2px solid #bef264;
+            outline-offset: 4px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
         }
     </style>
 </head>
@@ -85,8 +92,8 @@
                     <span class="size-1.5 rounded-full bg-lime-300"></span>
                     RBlazeTech · My studio
                 </p>
-                <h1 class="text-6xl font-semibold leading-[0.98] tracking-tight sm:text-7xl">
-                    A home for<br><span class="text-lime-300">what I build.</span>
+                <h1 class="text-4xl font-semibold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
+                    Frontend developer<br><span class="text-lime-300">and creative builder.</span>
                 </h1>
                 <p class="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
                     I'm Randy Blaze. I make websites, community projects, and useful online experiences while
@@ -149,8 +156,8 @@
                 <div class="grid grid-cols-1 gap-5">
                     <article class="group grid overflow-hidden rounded-3xl border border-white/10 bg-slate-900/70 transition hover:-translate-y-1 hover:border-lime-300/35 md:grid-cols-2" id="terralens" data-project="web">
                         <a class="relative block min-h-56 overflow-hidden bg-slate-800 md:min-h-80" href="https://terralensapp.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit TerraLens">
-                            <span class="absolute left-4 top-4 z-10 rounded-full border border-white/20 bg-slate-950/70 px-3 py-1 text-[11px] text-white backdrop-blur">RBlazeTech · 01</span>
-                            <img class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1580834341580-8c17a3a630ca?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Scenic destination featured on TerraLens" loading="lazy">
+                            <span class="absolute left-4 top-4 z-10 rounded-full border border-white/20 bg-slate-950/70 px-3 py-1 text-[11px] text-white backdrop-blur">Live site · 01</span>
+                            <img class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src="assets/terralens-screenshot.jpg" alt="Screenshot of the TerraLens homepage" loading="lazy">
                         </a>
                         <div class="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
                             <p class="text-xs font-semibold uppercase tracking-widest text-lime-200">Travel · Discovery</p>
@@ -167,6 +174,7 @@
                             <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-lime-200" href="https://terralensapp.com/" target="_blank" rel="noopener noreferrer">
                                 Visit terralensapp.com <i data-lucide="arrow-up-right" class="size-4"></i>
                             </a>
+                            <a class="mt-4 inline-flex text-sm font-semibold text-lime-200 hover:underline" href="projects/terralens.html">Read case study →</a>
                             <details class="mt-5 w-full border-t border-white/10 pt-4 text-sm">
                                 <summary class="cursor-pointer text-slate-300 transition hover:text-lime-200">A little more about TerraLens</summary>
                                 <p class="mt-3 leading-6 text-slate-400">Browse places by mood, explore destinations with real photos and practical details, catch live broadcasts, or find experiences hosted by locals.</p>
@@ -176,8 +184,8 @@
 
                     <article class="group grid overflow-hidden rounded-3xl border border-white/10 bg-slate-900/70 transition hover:-translate-y-1 hover:border-lime-300/35 md:grid-cols-2" id="dlshub" data-project="community">
                         <a class="relative block min-h-56 overflow-hidden bg-slate-800 md:min-h-80" href="https://dlshub.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit DLS Hub">
-                            <span class="absolute left-4 top-4 z-10 rounded-full border border-white/20 bg-slate-950/70 px-3 py-1 text-[11px] text-white backdrop-blur">RBlazeTech · 02</span>
-                            <img class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://randy-blaze.hallofcodes.org/dlshub.jpg" alt="DLS Hub community project preview" loading="lazy">
+                            <span class="absolute left-4 top-4 z-10 rounded-full border border-white/20 bg-slate-950/70 px-3 py-1 text-[11px] text-white backdrop-blur">Live site · 02</span>
+                            <img class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src="assets/dlshub-screenshot.jpg" alt="Screenshot of the DLS Hub homepage" loading="lazy">
                         </a>
                         <div class="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
                             <p class="text-xs font-semibold uppercase tracking-widest text-lime-200">Community · Gaming</p>
@@ -194,6 +202,7 @@
                             <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-lime-200" href="https://dlshub.vercel.app" target="_blank" rel="noopener noreferrer">
                                 Visit DLS Hub <i data-lucide="arrow-up-right" class="size-4"></i>
                             </a>
+                            <a class="mt-4 inline-flex text-sm font-semibold text-lime-200 hover:underline" href="projects/dlshub.html">Read case study →</a>
                             <details class="mt-5 w-full border-t border-white/10 pt-4 text-sm">
                                 <summary class="cursor-pointer text-slate-300 transition hover:text-lime-200">A little more about DLS Hub</summary>
                                 <p class="mt-3 leading-6 text-slate-400">It brings the community together around a feed, live chat, direct messages, leaderboards, and tournaments for Dream League Soccer fans.</p>
@@ -203,8 +212,8 @@
 
                     <article class="group grid overflow-hidden rounded-3xl border border-white/10 bg-slate-900/70 transition hover:-translate-y-1 hover:border-lime-300/35 md:grid-cols-2" id="enlargestudio" data-project="web">
                         <a class="relative block min-h-56 overflow-hidden bg-slate-800 md:min-h-80" href="https://enlarge-studio.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit EnlargeStudio">
-                            <span class="absolute left-4 top-4 z-10 rounded-full border border-white/20 bg-slate-950/70 px-3 py-1 text-[11px] text-white backdrop-blur">RBlazeTech · 03</span>
-                            <img class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src="https://randy-blaze.hallofcodes.org/studio.jpg" alt="EnlargeStudio project preview" loading="lazy">
+                            <span class="absolute left-4 top-4 z-10 rounded-full border border-white/20 bg-slate-950/70 px-3 py-1 text-[11px] text-white backdrop-blur">Live site · 03</span>
+                            <img class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" src="assets/enlargestudio-screenshot.jpg" alt="Screenshot of the EnlargeStudio homepage" loading="lazy">
                         </a>
                         <div class="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
                             <p class="text-xs font-semibold uppercase tracking-widest text-lime-200">Business · Creative</p>
@@ -221,6 +230,7 @@
                             <a class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-lime-200" href="https://enlarge-studio.vercel.app" target="_blank" rel="noopener noreferrer">
                                 Visit EnlargeStudio <i data-lucide="arrow-up-right" class="size-4"></i>
                             </a>
+                            <a class="mt-4 inline-flex text-sm font-semibold text-lime-200 hover:underline" href="projects/enlargestudio.html">Read case study →</a>
                             <details class="mt-5 w-full border-t border-white/10 pt-4 text-sm">
                                 <summary class="cursor-pointer text-slate-300 transition hover:text-lime-200">A little more about the studio</summary>
                                 <p class="mt-3 leading-6 text-slate-400">The site introduces the studio's enlargement and portrait options, shows examples of its work, and gives customers a direct way to ask about an order.</p>
@@ -362,7 +372,7 @@
 
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
-        lucide.createIcons();
+        if (window.lucide) lucide.createIcons();
 
         const projectFilters = document.querySelectorAll("[data-project-filter]");
         const projectCards = document.querySelectorAll("[data-project]");
